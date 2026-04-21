@@ -525,31 +525,6 @@ a:hover {
   color: var(--gold);
 }
 
-/* Responsive video wrapper */
-.video-responsive {
-  position: relative;
-  padding-bottom: 56.25%;
-  height: 0;
-  overflow: hidden;
-  border-radius: 8px;
-}
-.video-responsive iframe {
-  position: absolute;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  border: 0;
-}
-
-/* Polaroid photo grid */
-.polaroid-grid {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1.2rem;
-  padding: 1rem 0;
-}
-
 /* Responsive */
 @media (max-width: 900px) {
   .content-wrapper--sidebar {
@@ -594,10 +569,6 @@ a:hover {
   }
 
   .photo-mosaic {
-    grid-template-columns: repeat(2, 1fr);
-  }
-
-  .polaroid-grid {
     grid-template-columns: repeat(2, 1fr);
   }
 
